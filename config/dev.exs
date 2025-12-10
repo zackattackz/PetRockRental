@@ -71,6 +71,7 @@ config :pet_rock_rental, PetRockRentalWeb.Endpoint,
 # Enable dev routes for dashboard and mailbox
 config :pet_rock_rental,
   dev_routes: true,
+  oban_require: false,
   token_signing_secret: "zVNcr421InQZ1PVQiDeaNBjI7AZLgvVg"
 
 # Do not include metadata nor timestamps in development logs

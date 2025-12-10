@@ -14,7 +14,8 @@ defmodule PetRockRental.Application do
       {Oban,
        AshOban.config(
          Application.fetch_env!(:pet_rock_rental, :ash_domains),
-         Application.fetch_env!(:pet_rock_rental, Oban)
+         Application.fetch_env!(:pet_rock_rental, Oban),
+         require?: Application.get_env(:pet_rock_rental, :oban_require, true)
        )},
       {Phoenix.PubSub, name: PetRockRental.PubSub},
       # Start a worker by calling: PetRockRental.Worker.start_link(arg)

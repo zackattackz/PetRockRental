@@ -13,8 +13,7 @@ config :pet_rock_rental, Oban,
   engine: Oban.Engines.Basic,
   notifier: Oban.Notifiers.Postgres,
   queues: [default: 10],
-  repo: PetRockRental.Repo,
-  plugins: [{Oban.Plugins.Cron, []}]
+  repo: PetRockRental.Repo
 
 config :ash,
   allow_forbidden_field_for_relationships_by_default?: true,
