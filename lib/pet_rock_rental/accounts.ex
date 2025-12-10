@@ -7,6 +7,8 @@ defmodule PetRockRental.Accounts do
 
   resources do
     resource PetRockRental.Accounts.Token
-    resource PetRockRental.Accounts.User
+    resource PetRockRental.Accounts.User do
+      define :get_user_by_id, action: :read, get_by: :id
+    end
   end
 end

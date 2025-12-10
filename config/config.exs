@@ -7,7 +7,7 @@
 # General application configuration
 import Config
 
-config :ash_oban, pro?: false
+config :ash_oban, pro?: false, actor_persister: PetRockRental.AshObanActorPersister
 
 config :pet_rock_rental, Oban,
   engine: Oban.Engines.Basic,
@@ -61,7 +61,7 @@ config :spark,
 config :pet_rock_rental,
   ecto_repos: [PetRockRental.Repo],
   generators: [timestamp_type: :utc_datetime],
-  ash_domains: [PetRockRental.Accounts]
+  ash_domains: [PetRockRental.Mail, PetRockRental.Accounts]
 
 # Configure the endpoint
 config :pet_rock_rental, PetRockRentalWeb.Endpoint,
